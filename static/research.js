@@ -4,6 +4,16 @@ export default {
   `,
   papers: [
 	{
+	title: `Preprint: Carlos Soto, Aditya Kulkarni, Christoph von Tycowicz, and Martin Hanik. Differential Privacy Over Lie Groups. <em> arxiv</em>, 2026`,
+		bibTeX: `@article{soto2026differential,\n
+		title={Differential Privacy Over Lie Groups.},\n
+		author={Soto, Carlos and Kulkarni, Aditya and von Tycowicz, Christoph and Hanik, Martin},\n
+		journal={arXiv preprint arXiv:2611.38992},
+		year={2026},
+		url={https://arxiv.org/abs/2611.38992}}`,
+		link: 'https://arxiv.org/abs/2611.38992'
+	},
+	{
 	title: `Carlos Soto, Cheng Wang, Zipan Huang, and Xiaoyu Chen. Intrinsic Riemannian Cross-covariance for Manifold-valued Random Objects. <em> Advances in Neural Information Processing Systems</em>, 2026`,
 		bibTeX: `@article{soto2026RiemannCrossCovar,\n
 		title={Intrinsic Riemannian Cross-covariance for Manifold-valued Random Objects.},\n
