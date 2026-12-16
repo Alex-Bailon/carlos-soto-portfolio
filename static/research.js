@@ -45,13 +45,13 @@ export default {
 	title: `Preprint: Carlos Soto. Rao Differential Privacy. <em> arxiv</em>, 2026+`,
       	bibTeX: `@article{soto2025rao,
         title={Rao Differential Privacy},
-        author={Soto, Carlos},\n
+        author={Soto, Carlos},
         journal={arXiv preprint arXiv:2508.17135},
         year={2025}}`,
       	link: 'https://arxiv.org/abs/2508.17135',
     },
 	{
-	title: `Cheng Wang and Carlos Soto. Recursive Fr{\textbackslash}'echet Mean Estimation. <em> The Conference on Uncertainty in Artificial Intelligence </em>, 2026`,
+	title: `Cheng Wang and Carlos Soto. Recursive Frechet Mean Estimation. <em> The Conference on Uncertainty in Artificial Intelligence </em>, 2026`,
       	bibTeX: `@inproceedings{Wang2026Recursive,
         title={Recursive Fr{\textbackslash}'echet Mean Estimation},
         author={Wang, Cheng and Soto, Carlos},
