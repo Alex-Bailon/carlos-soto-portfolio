@@ -23,7 +23,7 @@ export default {
 		link: 'https://arxiv.org/abs/2610.18504'
 	},
 	{
-		title: `Preprint:Jose M. Cruz Mendez and Carlos J. Soto. Comparison of SRVF and Signature Kernels Analyzing Chromosomal Conformations. <em> arxiv</em>, 2026`,
+		title: `Preprint: Jose M. Cruz Mendez and Carlos J. Soto. Comparison of SRVF and Signature Kernels Analyzing Chromosomal Conformations. <em> arxiv</em>, 2026`,
 		bibTeX: `@article{mendez2026comparison,
 		title={Comparison of SRVF and Signature Kernels Analyzing Chromosomal Conformations},
 		author={Mendez, Jose M Cruz and Soto, Carlos J},
@@ -99,8 +99,6 @@ export default {
 			  booktitle={2022 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)}, 
 			  title={TADBay: A Bayesian Construction of Topologically Associated Domains}, 
 			  year={2022},
-			  volume={},
-			  number={},
 			  pages={233-240},
 			  doi={10.1109/BIBM55620.2022.9995248}}`,
       link: 'https://ieeexplore.ieee.org/abstract/document/9995248',
@@ -115,8 +113,6 @@ export default {
 			booktitle={2021 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)}, 
 			title={Representation of Chromosome Conformations Using a Shape Alphabet Across Modeling Methods}, 
 			year={2021},
-			volume={},
-			number={},
 			pages={151--156},
 			doi={10.1109/BIBM52615.2021.9669716}}`,
       link: 'https://ieeexplore.ieee.org/document/9669716',
