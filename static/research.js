@@ -5,19 +5,37 @@ export default {
   papers: [
 	{
 	title: `Preprint: Carlos Soto, Aditya Kulkarni, Christoph von Tycowicz, and Martin Hanik. Differential Privacy Over Lie Groups. <em> arxiv</em>, 2026`,
-		bibTeX: `@article{soto2026differential,\n
-		title={Differential Privacy Over Lie Groups.},\n
-		author={Soto, Carlos and Kulkarni, Aditya and von Tycowicz, Christoph and Hanik, Martin},\n
+		bibTeX: `@article{soto2026differential,
+		title={Differential Privacy Over Lie Groups.},
+		author={Soto, Carlos and Kulkarni, Aditya and von Tycowicz, Christoph and Hanik, Martin},
 		journal={arXiv preprint arXiv:2611.38992},
 		year={2026},
 		url={https://arxiv.org/abs/2611.38992}}`,
 		link: 'https://arxiv.org/abs/2611.38992'
 	},
 	{
+		title: `Preprint: Aditya Kulkarni, Davide Sartor, Carlos Soto, and Nathan Wycoff. How Low Can You Go: Fine-Tuning LLMs with Bayesian Optimization (LlMBO). <em> arxiv</em>, 2026`,
+		bibTeX: `@article{kulkarni2026low,
+		title={How Low Can You Go: Fine-Tuning LLMs with Bayesian Optimization (LlMBO)},
+		author={Kulkarni, Aditya and Sartor, Davide and Soto, Carlos and Wycoff, Nathan},
+		journal={arXiv preprint arXiv:2610.18504},
+		year={2026}}`,
+		link: 'https://arxiv.org/abs/2610.18504'
+	},
+	{
+		title: `Preprint:Jose M. Cruz Mendez and Carlos J. Soto. Comparison of SRVF and Signature Kernels Analyzing Chromosomal Conformations. <em> arxiv</em>, 2026`,
+		bibTeX: `@article{mendez2026comparison,
+		title={Comparison of SRVF and Signature Kernels Analyzing Chromosomal Conformations},
+		author={Mendez, Jose M Cruz and Soto, Carlos J},
+		journal={arXiv preprint arXiv:2611.39199},
+		year={2026}}`,
+		link: 'https://arxiv.org/abs/2611.39199'
+	},
+	{
 	title: `Carlos Soto, Cheng Wang, Zipan Huang, and Xiaoyu Chen. Intrinsic Riemannian Cross-covariance for Manifold-valued Random Objects. <em> Advances in Neural Information Processing Systems</em>, 2026`,
-		bibTeX: `@article{soto2026RiemannCrossCovar,\n
-		title={Intrinsic Riemannian Cross-covariance for Manifold-valued Random Objects.},\n
-		author={Soto, Carlos and Wang, Cheng and Huang, Zipan and Chen, Xiaoyu},\n
+		bibTeX: `@article{soto2026RiemannCrossCovar,
+		title={Intrinsic Riemannian Cross-covariance for Manifold-valued Random Objects.},
+		author={Soto, Carlos and Wang, Cheng and Huang, Zipan and Chen, Xiaoyu},
 		jbooktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
 		year={2026},
 		url={https://openreview.net/forum?id=teJdXSWBH8}}`,
@@ -25,10 +43,10 @@ export default {
 	},
 	{
 	title: `Preprint: Carlos Soto. Rao Differential Privacy. <em> arxiv</em>, 2026+`,
-      	bibTeX: `@article{soto2025rao,\n
-        title={Rao Differential Privacy},\n
+      	bibTeX: `@article{soto2025rao,
+        title={Rao Differential Privacy},
         author={Soto, Carlos},\n
-        journal={arXiv preprint arXiv:2508.17135},\n
+        journal={arXiv preprint arXiv:2508.17135},
         year={2025}}`,
       	link: 'https://arxiv.org/abs/2508.17135',
     },
@@ -111,7 +129,6 @@ export default {
         author={Soto, Carlos and Bryner, Darshan and Neretti, Nicola and Srivastava, Anuj},
         journal={Journal of Computational Biology},
         year={2021},
-        publisher={Mary Ann Liebert, Inc., publishers 140 Huguenot Street, 3rd Floor New~…}
         }`,
       link: 'https://www.liebertpub.com/doi/abs/10.1089/cmb.2020.0383',
     },
@@ -154,8 +171,7 @@ export default {
         pages={85--90},
         year={2018},
         publisher={IEEE}
-        }`,
-  
+        }`,  
       link: 'https://ieeexplore.ieee.org/abstract/document/8401489',
     },
   ],
